@@ -1,0 +1,4 @@
+controller,scenario,episodes,deliveries,success_rate_pct,pickups,pickup_rate_pct,collisions,collision_rate_pct,timeouts,timeout_rate_pct,failed_before_pickup,failed_after_pickup,mean_reward,mean_steps,wall_collisions,shelf_collisions,worker_collisions
+Random,Overall,600,0,0.0,51,8.5,455,75.83333333333333,145,24.166666666666668,549,51,-41.560955559394856,283.385,323,132,0
+Rule-based,Overall,600,344,57.333333333333336,600,100.0,256,42.666666666666664,0,0.0,0,256,57.00251222940012,92.355,0,203,53
+DQN,Overall,600,493,82.16666666666667,600,100.0,96,16.0,11,1.8333333333333333,0,107,95.60339091778575,75.40333333333334,0,16,80
