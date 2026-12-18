@@ -1,0 +1,68 @@
+{
+  "learning_rate": 0.0001,
+  "buffer_size": 200000,
+  "learning_starts": 5000,
+  "batch_size": 64,
+  "tau": 1.0,
+  "gamma": 0.99,
+  "train_freq": 4,
+  "gradient_steps": 1,
+  "target_update_interval": 1000,
+  "exploration_fraction": 0.3,
+  "exploration_initial_eps": 1.0,
+  "exploration_final_eps": 0.05,
+  "optimize_memory_usage": false,
+  "n_steps": 1,
+  "max_grad_norm": 10,
+  "stats_window_size": 100,
+  "replay_buffer_class": null,
+  "replay_buffer_kwargs": null,
+  "policy_kwargs": {
+    "net_arch": [
+      128,
+      128
+    ]
+  },
+  "verbose": 1,
+  "seed": 42,
+  "device": "cpu",
+  "tensorboard_log": null,
+  "policy": "MlpPolicy",
+  "sb3": "2.9.2",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.1.3",
+  "n_envs": 1,
+  "torch_threads": 1,
+  "action_noise": null,
+  "use_sde": false,
+  "sde_sample_freq": -1,
+  "use_sde_at_warmup": false,
+  "replay_timeout_handling": true,
+  "optimizer": "Adam",
+  "optimizer_defaults": {
+    "lr": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": null,
+    "capturable": false,
+    "differentiable": false,
+    "fused": null,
+    "decoupled_weight_decay": false
+  },
+  "activation": "ReLU",
+  "loss": "SB3 smooth L1 (Huber)",
+  "validation_interval": 25000,
+  "timesteps": 300000,
+  "seed_audit": "Saved seed-bearing logs, code references and documented prior ranges checked. No recorded use of 60000-60599.",
+  "frozen_checkpoint_sha256": "77e56741190026941391084df3b68fe348625418372c8e76dc8e5f8368441ef2",
+  "development_seeds": [
+    60000,
+    60599
+  ]
+}

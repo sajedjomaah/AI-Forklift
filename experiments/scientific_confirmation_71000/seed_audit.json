@@ -1,0 +1,73 @@
+{
+  "confirmation_range_inclusive": [
+    71000,
+    71599
+  ],
+  "recorded_seed_ranges_from_files": [
+    [
+      42,
+      42
+    ],
+    [
+      123,
+      123
+    ],
+    [
+      456,
+      456
+    ],
+    [
+      20000,
+      20009
+    ],
+    [
+      50000,
+      50599
+    ],
+    [
+      60000,
+      60599
+    ]
+  ],
+  "historical_protocol_ranges_from_source_reports_and_conversation": {
+    "baselines": [
+      42,
+      241
+    ],
+    "pilot_evaluation": [
+      10000,
+      10299
+    ],
+    "validation": [
+      20000,
+      20089
+    ],
+    "phase_11_confirmation": [
+      40000,
+      40599
+    ],
+    "published_final": [
+      50000,
+      50599
+    ],
+    "scenario_C_development": [
+      60000,
+      60599
+    ],
+    "original_training_seeds": [
+      42,
+      123,
+      456
+    ]
+  },
+  "resolved_audit_hit": "71,429 in the technical report is a neural-network parameter count.",
+  "counts": {
+    "text_and_document_files": 70,
+    "csv_files": 140,
+    "training_checkpoint_seed_values": 273,
+    "seed_values": 39084
+  },
+  "conflicts": [],
+  "unresolved_text_hits": [],
+  "scope": "Available project sources, CSV seed columns, SB3 archive seed metadata, DOCX/PPTX source and project history. No known prior use. Unlogged historical seed usage cannot be established."
+}

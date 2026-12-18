@@ -1,0 +1,50 @@
+{
+  "learning_rate": 0.0001,
+  "buffer_size": 200000,
+  "learning_starts": 5000,
+  "batch_size": 64,
+  "tau": 1.0,
+  "gamma": 0.99,
+  "train_freq": 4,
+  "gradient_steps": 1,
+  "target_update_interval": 1000,
+  "exploration_fraction": 0.3,
+  "exploration_initial_eps": 1.0,
+  "exploration_final_eps": 0.05,
+  "optimize_memory_usage": false,
+  "n_steps": 1,
+  "max_grad_norm": 10,
+  "stats_window_size": 100,
+  "replay_buffer_class": "ReplayTelemetry with unchanged SB3 sampling",
+  "replay_buffer_kwargs": null,
+  "policy_kwargs": {
+    "net_arch": [
+      128,
+      128
+    ]
+  },
+  "verbose": 1,
+  "seed": 42,
+  "device": "cpu",
+  "tensorboard_log": null,
+  "width": 16,
+  "scenario_weights": {
+    "A": 0.25,
+    "B": 0.25,
+    "C": 0.5
+  },
+  "timesteps": 300000,
+  "eval_seeds": [
+    60000,
+    60599
+  ],
+  "eval_interval": 25000,
+  "frozen_checkpoint_sha256": "77e56741190026941391084df3b68fe348625418372c8e76dc8e5f8368441ef2",
+  "tested": 25,
+  "thresholds": {
+    "approach": "Carrying in C, x within patrol x bounds expanded by 0.55, y 0.55 to 1.0 units south of patrol.",
+    "near_wait": "Action 3 before first counted crossing, carrying, at or south of patrol, worker within 1.0 unit at action start.",
+    "crossing": "After approach, reach 0.55 units north of patrol while carrying at action start and within expanded patrol x bounds, on a collision-free step. Count once per episode.",
+    "sequence": "Counted crossing after a near-worker wait recorded on or after approach."
+  }
+}

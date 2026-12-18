@@ -1,0 +1,94 @@
+[
+  [
+    0.8,
+    "This is AI Forklift, a warehouse navigation project using deep reinforcement learning."
+  ],
+  [
+    5.4,
+    "We built the Gymnasium environment and trained a D Q N with Stable Baselines Three."
+  ],
+  [
+    10.4,
+    "The forklift collects the pallet and carries it to the dock."
+  ],
+  [
+    15.2,
+    "It must avoid shelves and a moving worker."
+  ],
+  [
+    19.5,
+    "The agent learns from observations, actions, and rewards."
+  ],
+  [
+    25.5,
+    "In Scenario A, all three controllers start from the same mission state."
+  ],
+  [
+    31.6,
+    "Random samples an action. Rule based follows programmed rules."
+  ],
+  [
+    38.8,
+    "D Q N selects the action with the highest learned value."
+  ],
+  [
+    55.3,
+    "Here, both Rule based and D Q N deliver the pallet."
+  ],
+  [
+    60.6,
+    "Scenario B changes the starting heading and moves the pallet."
+  ],
+  [
+    68.6,
+    "The programmed controller picks up the pallet, then collides with a shelf."
+  ],
+  [
+    78.1,
+    "The learned policy takes a different route and reaches the dock."
+  ],
+  [
+    84.5,
+    "The forklift passes the far end of the shelf before turning toward the dock."
+  ],
+  [
+    94.7,
+    "On the independent missions in B, D Q N delivered about ninety two percent. Rule based delivered none."
+  ],
+  [
+    105.5,
+    "Scenario C moves the worker patrol across the delivery route."
+  ],
+  [
+    116.7,
+    "In this successful example, the forklift approaches the crossing and moves forward."
+  ],
+  [
+    125.5,
+    "The worker is clear as the forklift crosses, and the pallet reaches the dock."
+  ],
+  [
+    135.5,
+    "Another mission shows the weakness. Forward receives the highest predicted return."
+  ],
+  [
+    145,
+    "We tested worker relative observations, more crossing practice, and reward shaping."
+  ],
+  [
+    151.5,
+    "Shaping helped on average during development, but we kept the original model."
+  ],
+  [
+    157,
+    "Forward causes a collision here. Rule based delivered more crossing missions overall."
+  ],
+  [
+    166,
+    "Across six hundred matched missions, D Q N delivered eighty three percent."
+  ],
+  [
+    172,
+    "That is twenty five percentage points ahead of Rule based overall. Worker avoidance remains a challenge."
+  ]
+]

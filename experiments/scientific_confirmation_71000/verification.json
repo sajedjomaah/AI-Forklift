@@ -1,0 +1,14 @@
+{
+  "evaluation_seconds": 535.2309179000003,
+  "policy_evaluations": 17,
+  "episodes": 10200,
+  "matched_initial_states": 600,
+  "frozen_and_candidate_sha256": {
+    "models\\dqn_buffer200k_300k_best.zip": "77e56741190026941391084df3b68fe348625418372c8e76dc8e5f8368441ef2",
+    "experiments\\approach_risk_verified_seed42\\shaped16\\step250000.zip": "612565231393594e9b5ad8084dcfe8a6c318926cb389fcbdb7f9dfc169894c69",
+    "experiments\\worker_relative_seed42\\treatment20\\step300000.zip": "77fd3b9ca74ec377b53073ca3326272ebeffcb60ab3c60d4488229718d455017"
+  },
+  "all_selected_archives_unchanged": true,
+  "deterministic_dqn": true,
+  "training": false
+}

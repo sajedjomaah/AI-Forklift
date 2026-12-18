@@ -1,0 +1,48 @@
+AI Forklift | Demonstration narration
+Windows English narration with exact playback cue times.
+
+00:00.800–00:05.231  This is AI Forklift, a warehouse navigation project using deep reinforcement learning.
+
+00:05.400–00:09.827  We built the Gymnasium environment and trained a DQN with Stable Baselines Three.
+
+00:10.400–00:14.414  The forklift collects the pallet and carries it to the dock.
+
+00:15.200–00:18.489  It must avoid shelves and a moving worker.
+
+00:19.500–00:24.274  The agent learns from observations, actions, and rewards.
+
+00:25.500–00:30.919  In Scenario A, all three controllers start from the same mission state.
+
+00:31.600–00:37.399  Random samples an action. Rule-based follows programmed rules.
+
+00:38.800–00:43.084  DQN selects the action with the highest learned value.
+
+00:55.300–00:59.819  Here, both Rule-based and DQN deliver the pallet.
+
+01:00.600–01:04.989  Scenario B changes the starting heading and moves the pallet.
+
+01:08.600–01:13.844  The programmed controller picks up the pallet, then collides with a shelf.
+
+01:18.100–01:22.239  The learned policy takes a different route and reaches the dock.
+
+01:24.500–01:29.544  The forklift passes the far end of the shelf before turning toward the dock.
+
+01:34.700–01:43.063  On the independent missions in B, DQN delivered about ninety two percent. Rule-based delivered none.
+
+01:45.500–01:50.119  Scenario C moves the worker patrol across the delivery route.
+
+01:56.700–02:02.729  In this successful example, the forklift approaches the crossing and moves forward.
+
+02:05.500–02:11.009  The worker is clear as the forklift crosses, and the pallet reaches the dock.
+
+02:15.500–02:21.953  Another mission shows the weakness. Forward receives the highest predicted return.
+
+02:25.000–02:31.319  We tested worker-relative observations, more crossing practice, and reward shaping.
+
+02:31.500–02:36.818  Shaping helped on average during development, but we kept the original model.
+
+02:37.000–02:43.673  Forward causes a collision here. Rule-based delivered more crossing missions overall.
+
+02:46.000–02:51.799  Across six hundred matched missions, DQN delivered eighty three percent.
+
+02:52.000–02:59.833  That is twenty five percentage points ahead of Rule-based overall. Worker avoidance remains a challenge.

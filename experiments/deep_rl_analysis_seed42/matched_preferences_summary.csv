@@ -1,0 +1,13 @@
+seed,against_checkpoint,states,disagreements,first_step,frozen_action,other_action
+60000,250000,66,2,25,Turn left,Forward
+60000,300000,66,4,25,Turn left,Forward
+60004,250000,78,6,14,Turn right,Forward
+60004,300000,78,5,14,Turn right,Forward
+60009,250000,67,2,27,Turn left,Forward
+60009,300000,67,3,42,Forward,Turn left
+60001,250000,53,2,27,Turn left,Forward
+60001,300000,53,1,43,Forward,Turn left
+60068,250000,30,4,14,Turn right,Forward
+60068,300000,30,2,15,Forward,Turn right
+60088,250000,500,241,14,Turn right,Forward
+60088,300000,500,130,15,Forward,Turn right

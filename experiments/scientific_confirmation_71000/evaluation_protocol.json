@@ -1,0 +1,11 @@
+{
+  "seeds": [
+    71000,
+    71599
+  ],
+  "unique_dqn_policies": 15,
+  "random_action_rng": "NumPy default_rng(SeedSequence([71000456, episode_seed])) per mission",
+  "deterministic_dqn": true,
+  "environment": "Original ForkliftEnv, unmodified reward",
+  "training": false
+}

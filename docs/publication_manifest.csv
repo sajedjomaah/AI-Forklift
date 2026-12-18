@@ -1,0 +1,321 @@
+path,category,disposition,bytes,origin
+.gitattributes,Configuration,essential,14,public only
+.gitignore,Configuration,essential,787,local
+baselines.py,Core implementation,essential,7870,local
+docs/demonstration/AI_Forklift_Demonstration.mp4,Final Panda3D demonstration,essential,7394536,local
+docs/demonstration/Narration_Script.pdf,Final Panda3D demonstration,essential,14438,local
+docs/demonstration/Narration_Script.txt,Final Panda3D demonstration,essential,2379,local
+docs/demonstration/source/capture.py,Demonstration reproduction,scientific evidence,6470,local
+docs/demonstration/source/cues.json,Demonstration reproduction,scientific evidence,2365,local
+docs/demonstration/source/edit.py,Demonstration reproduction,scientific evidence,12688,local
+docs/demonstration/source/narrate.ps1,Demonstration reproduction,scientific evidence,839,local
+docs/demonstration/source/README.md,Demonstration reproduction,scientific evidence,1806,local
+docs/demonstration/source/verify.py,Demonstration reproduction,scientific evidence,5805,local
+docs/demonstration/Subtitles.srt,Final Panda3D demonstration,essential,2562,local
+docs/demonstration/verification.json,Final Panda3D demonstration,scientific evidence,5028,local
+docs/final/Presentation.pdf,Official university deliverables,essential,443981,local
+docs/final/Scientific_Report.pdf,Official university deliverables,essential,1283641,local
+docs/images/warehouse-viewer.png,Simulator and demonstration,essential,103143,public only
+docs/publication_manifest.csv,Documentation,scientific evidence,37182,local
+docs/REPOSITORY_ORGANIZATION.md,Documentation,scientific evidence,651,local
+evaluate_dqn.py,Training and evaluation scripts,essential,3304,local
+experiments/approach_risk_seed42/run_shaping.py,Training and evaluation scripts,scientific evidence,12749,local
+experiments/approach_risk_verified_seed42/analyze_shaping.py,Scientific experiments,scientific evidence,8871,local
+experiments/approach_risk_verified_seed42/checkpoint_behavior.csv,Logs and evaluation datasets,scientific evidence,347,local
+experiments/approach_risk_verified_seed42/configuration.json,Scientific experiments,scientific evidence,1514,local
+experiments/approach_risk_verified_seed42/failure_counts.csv,Logs and evaluation datasets,scientific evidence,3584,local
+experiments/approach_risk_verified_seed42/greedy_learning_curves.png,Scientific experiments,scientific evidence,289100,local
+experiments/approach_risk_verified_seed42/matched_checkpoints.csv,Logs and evaluation datasets,scientific evidence,10585,local
+experiments/approach_risk_verified_seed42/paired_differences.csv,Logs and evaluation datasets,scientific evidence,37853,local
+experiments/approach_risk_verified_seed42/README.md,Documentation,scientific evidence,1751,local
+experiments/approach_risk_verified_seed42/results.txt,Scientific experiments,scientific evidence,11934,local
+experiments/approach_risk_verified_seed42/reward_and_behavior.png,Scientific experiments,scientific evidence,140721,local
+experiments/approach_risk_verified_seed42/run_shaping.py,Training and evaluation scripts,scientific evidence,13995,local
+experiments/approach_risk_verified_seed42/shaped16/duration.json,Scientific experiments,scientific evidence,113,local
+experiments/approach_risk_verified_seed42/shaped16/learning_curve.csv,Logs and evaluation datasets,scientific evidence,5041,local
+experiments/approach_risk_verified_seed42/shaped16/step100000_behavior.csv,Logs and evaluation datasets,scientific evidence,10261,local
+experiments/approach_risk_verified_seed42/shaped16/step100000_episodes.csv,Logs and evaluation datasets,scientific evidence,31671,local
+experiments/approach_risk_verified_seed42/shaped16/step125000_behavior.csv,Logs and evaluation datasets,scientific evidence,10261,local
+experiments/approach_risk_verified_seed42/shaped16/step125000_episodes.csv,Logs and evaluation datasets,scientific evidence,32512,local
+experiments/approach_risk_verified_seed42/shaped16/step150000_behavior.csv,Logs and evaluation datasets,scientific evidence,10261,local
+experiments/approach_risk_verified_seed42/shaped16/step150000_episodes.csv,Logs and evaluation datasets,scientific evidence,32568,local
+experiments/approach_risk_verified_seed42/shaped16/step175000_behavior.csv,Logs and evaluation datasets,scientific evidence,10261,local
+experiments/approach_risk_verified_seed42/shaped16/step175000_episodes.csv,Logs and evaluation datasets,scientific evidence,32869,local
+experiments/approach_risk_verified_seed42/shaped16/step200000_behavior.csv,Logs and evaluation datasets,scientific evidence,10261,local
+experiments/approach_risk_verified_seed42/shaped16/step200000_episodes.csv,Logs and evaluation datasets,scientific evidence,32395,local
+experiments/approach_risk_verified_seed42/shaped16/step225000_behavior.csv,Logs and evaluation datasets,scientific evidence,10261,local
+experiments/approach_risk_verified_seed42/shaped16/step225000_episodes.csv,Logs and evaluation datasets,scientific evidence,31837,local
+experiments/approach_risk_verified_seed42/shaped16/step250000.zip,Experimental checkpoints,scientific evidence,335981,local
+experiments/approach_risk_verified_seed42/shaped16/step250000_behavior.csv,Logs and evaluation datasets,scientific evidence,10261,local
+experiments/approach_risk_verified_seed42/shaped16/step250000_episodes.csv,Logs and evaluation datasets,scientific evidence,31781,local
+experiments/approach_risk_verified_seed42/shaped16/step25000_behavior.csv,Logs and evaluation datasets,scientific evidence,10261,local
+experiments/approach_risk_verified_seed42/shaped16/step25000_episodes.csv,Logs and evaluation datasets,scientific evidence,30503,local
+experiments/approach_risk_verified_seed42/shaped16/step275000_behavior.csv,Logs and evaluation datasets,scientific evidence,10261,local
+experiments/approach_risk_verified_seed42/shaped16/step275000_episodes.csv,Logs and evaluation datasets,scientific evidence,32565,local
+experiments/approach_risk_verified_seed42/shaped16/step300000_behavior.csv,Logs and evaluation datasets,scientific evidence,10261,local
+experiments/approach_risk_verified_seed42/shaped16/step300000_episodes.csv,Logs and evaluation datasets,scientific evidence,32483,local
+experiments/approach_risk_verified_seed42/shaped16/step50000_behavior.csv,Logs and evaluation datasets,scientific evidence,10261,local
+experiments/approach_risk_verified_seed42/shaped16/step50000_episodes.csv,Logs and evaluation datasets,scientific evidence,30921,local
+experiments/approach_risk_verified_seed42/shaped16/step75000_behavior.csv,Logs and evaluation datasets,scientific evidence,10261,local
+experiments/approach_risk_verified_seed42/shaped16/step75000_episodes.csv,Logs and evaluation datasets,scientific evidence,31542,local
+experiments/approach_risk_verified_seed42/shaped16/training_episodes.csv,Logs and evaluation datasets,scientific evidence,289905,local
+experiments/approach_risk_verified_seed42/shaped16/training_rewards.csv,Logs and evaluation datasets,scientific evidence,827,local
+experiments/approach_risk_verified_seed42/training_diagnostics.png,Scientific experiments,scientific evidence,179910,local
+experiments/approach_risk_verified_seed42/verification.json,Scientific experiments,scientific evidence,699,local
+experiments/approach_risk_verified_seed42/verification_summary.txt,Scientific experiments,scientific evidence,6636,local
+experiments/approach_risk_verified_seed42/verify_shaping_outputs.py,Scientific experiments,scientific evidence,4643,local
+experiments/deep_rl_analysis_seed42/01_action_preferences.png,Scientific experiments,scientific evidence,193016,local
+experiments/deep_rl_analysis_seed42/02_returns_and_targets.png,Scientific experiments,scientific evidence,244652,local
+experiments/deep_rl_analysis_seed42/03_training_and_validation.png,Scientific experiments,scientific evidence,309952,local
+experiments/deep_rl_analysis_seed42/04_recorded_loss.png,Scientific experiments,scientific evidence,105642,local
+experiments/deep_rl_analysis_seed42/05_epsilon_and_replay.png,Scientific experiments,scientific evidence,136854,local
+experiments/deep_rl_analysis_seed42/06_reward_decomposition.png,Scientific experiments,scientific evidence,70467,local
+experiments/deep_rl_analysis_seed42/analysis_log.txt,Scientific experiments,scientific evidence,5754,local
+experiments/deep_rl_analysis_seed42/drl_figures.pdf,Scientific experiments,scientific evidence,74256,local
+experiments/deep_rl_analysis_seed42/episode_reward_decomposition.csv,Logs and evaluation datasets,scientific evidence,3246,local
+experiments/deep_rl_analysis_seed42/epsilon_replay_schedule.csv,Logs and evaluation datasets,scientific evidence,2463,local
+experiments/deep_rl_analysis_seed42/execution_summary.json,Scientific experiments,scientific evidence,1313,local
+experiments/deep_rl_analysis_seed42/matched_checkpoint_preferences.csv,Logs and evaluation datasets,scientific evidence,317045,local
+experiments/deep_rl_analysis_seed42/matched_preferences_summary.csv,Logs and evaluation datasets,scientific evidence,576,local
+experiments/deep_rl_analysis_seed42/plot_and_summarize.py,Scientific experiments,scientific evidence,9921,local
+experiments/deep_rl_analysis_seed42/presentation_notes.md,Documentation,scientific evidence,1253,local
+experiments/deep_rl_analysis_seed42/q_value_decisions.csv,Logs and evaluation datasets,scientific evidence,26737,local
+experiments/deep_rl_analysis_seed42/recorded_control16_loss.csv,Logs and evaluation datasets,scientific evidence,1053,local
+experiments/deep_rl_analysis_seed42/replay_analysis.py,Scientific experiments,scientific evidence,8813,local
+experiments/deep_rl_analysis_seed42/replay_log.txt,Scientific experiments,scientific evidence,4386,local
+experiments/deep_rl_analysis_seed42/replay_verification.json,Scientific experiments,scientific evidence,1126,local
+experiments/deep_rl_analysis_seed42/technical_analysis.md,Documentation,scientific evidence,13956,local
+experiments/deep_rl_analysis_seed42/training_performance_aligned.csv,Logs and evaluation datasets,scientific evidence,11338,local
+experiments/deep_rl_analysis_seed42/trajectory_transitions.csv,Logs and evaluation datasets,scientific evidence,2015602,local
+experiments/deep_rl_analysis_seed42/write_report.py,Scientific experiments,scientific evidence,13453,local
+experiments/failure_reproducibility_audit/analyze_failures.py,Scientific experiments,scientific evidence,15594,local
+experiments/failure_reproducibility_audit/artifact_inventory.csv,Logs and evaluation datasets,scientific evidence,8004,local
+experiments/failure_reproducibility_audit/audit_reproducibility.py,Scientific experiments,scientific evidence,9964,local
+experiments/failure_reproducibility_audit/audit_verification.json,Scientific experiments,scientific evidence,3234,local
+experiments/failure_reproducibility_audit/buffer200k_failure_classification.csv,Logs and evaluation datasets,scientific evidence,5919,local
+experiments/failure_reproducibility_audit/checkpoint_inventory.csv,Logs and evaluation datasets,scientific evidence,18383,local
+experiments/failure_reproducibility_audit/development_trace_behavior.csv,Logs and evaluation datasets,scientific evidence,1627,local
+experiments/failure_reproducibility_audit/failure_analysis.md,Documentation,scientific evidence,10134,local
+experiments/failure_reproducibility_audit/failure_analysis_timing.json,Scientific experiments,scientific evidence,46,local
+experiments/failure_reproducibility_audit/paired_outcome_changes.pdf,Scientific experiments,scientific evidence,17926,local
+experiments/failure_reproducibility_audit/paired_outcome_changes.png,Scientific experiments,scientific evidence,98222,local
+experiments/failure_reproducibility_audit/paired_outcome_transitions.csv,Logs and evaluation datasets,scientific evidence,30832,local
+experiments/failure_reproducibility_audit/reference_failure_classification.csv,Logs and evaluation datasets,scientific evidence,1627,local
+experiments/failure_reproducibility_audit/reproducibility_audit.md,Documentation,scientific evidence,6038,local
+experiments/failure_reproducibility_audit/reproducibility_exact_matches.csv,Logs and evaluation datasets,scientific evidence,1244,local
+experiments/failure_reproducibility_audit/reproduction_commands.md,Documentation,scientific evidence,7069,local
+experiments/failure_reproducibility_audit/scenario_c_consolidation.md,Documentation,scientific evidence,5247,local
+experiments/failure_reproducibility_audit/scenario_c_learning_differences.csv,Logs and evaluation datasets,scientific evidence,7144,local
+experiments/failure_reproducibility_audit/scenario_c_matched_comparison.csv,Logs and evaluation datasets,scientific evidence,2916,local
+experiments/failure_reproducibility_audit/test_status.json,Scientific experiments,scientific evidence,30,local
+experiments/README.md,Documentation,scientific evidence,5692,local
+experiments/replay_buffer_three_seeds/analyze_comparison.py,Scientific experiments,scientific evidence,7276,local
+experiments/replay_buffer_three_seeds/benchmark.py,Scientific experiments,scientific evidence,1828,local
+experiments/replay_buffer_three_seeds/benchmark_background.txt,Scientific experiments,scientific evidence,152,local
+experiments/replay_buffer_three_seeds/benchmark_default.txt,Scientific experiments,scientific evidence,1088,local
+experiments/replay_buffer_three_seeds/benchmark_interop1.txt,Scientific experiments,scientific evidence,1084,local
+experiments/replay_buffer_three_seeds/logs/dqn_300k_seed456_episodes.csv,Logs and evaluation datasets,scientific evidence,111983,local
+experiments/replay_buffer_three_seeds/logs/dqn_300k_seed456_progress.csv,Logs and evaluation datasets,scientific evidence,1473,local
+experiments/replay_buffer_three_seeds/logs/dqn_300k_seed456_validation.csv,Logs and evaluation datasets,scientific evidence,1780,local
+experiments/replay_buffer_three_seeds/logs/dqn_buffer200k_300k_seed456_episodes.csv,Logs and evaluation datasets,scientific evidence,119556,local
+experiments/replay_buffer_three_seeds/logs/dqn_buffer200k_300k_seed456_progress.csv,Logs and evaluation datasets,scientific evidence,1435,local
+experiments/replay_buffer_three_seeds/logs/dqn_buffer200k_300k_seed456_validation.csv,Logs and evaluation datasets,scientific evidence,1600,local
+experiments/replay_buffer_three_seeds/matched_learning_curves.csv,Logs and evaluation datasets,scientific evidence,12940,local
+experiments/replay_buffer_three_seeds/models/dqn_300k_seed456_final.zip,Experimental checkpoints,scientific evidence,335970,local
+experiments/replay_buffer_three_seeds/models/dqn_300k_seed456_step275000.zip,Experimental checkpoints,scientific evidence,335986,local
+experiments/replay_buffer_three_seeds/models/dqn_buffer200k_300k_seed456_best.zip,Experimental checkpoints,scientific evidence,335986,local
+experiments/replay_buffer_three_seeds/models/dqn_buffer200k_300k_seed456_final.zip,Experimental checkpoints,scientific evidence,335970,local
+experiments/replay_buffer_three_seeds/models/dqn_buffer200k_300k_seed456_step275000.zip,Experimental checkpoints,scientific evidence,335986,local
+experiments/replay_buffer_three_seeds/README.md,Documentation,scientific evidence,1376,local
+experiments/replay_buffer_three_seeds/reproducibility.csv,Logs and evaluation datasets,scientific evidence,1248,local
+experiments/replay_buffer_three_seeds/results.txt,Scientific experiments,scientific evidence,6458,local
+experiments/replay_buffer_three_seeds/run_original_trainer.py,Training and evaluation scripts,scientific evidence,578,local
+experiments/replay_buffer_three_seeds/six_run_matrix.csv,Logs and evaluation datasets,scientific evidence,647,local
+experiments/replay_buffer_three_seeds/three_seed_curve_statistics.csv,Logs and evaluation datasets,scientific evidence,11480,local
+experiments/replay_buffer_three_seeds/three_seed_learning_curves.png,Scientific experiments,scientific evidence,362695,local
+experiments/replay_buffer_three_seeds/three_seed_summary.csv,Logs and evaluation datasets,scientific evidence,689,local
+experiments/scientific_confirmation_71000/01_validation_learning_curves.png,Scientific experiments,scientific evidence,419064,local
+experiments/scientific_confirmation_71000/02_buffer_confirmation.png,Scientific experiments,scientific evidence,66257,local
+experiments/scientific_confirmation_71000/03_dqn_vs_reference.png,Scientific experiments,scientific evidence,52550,local
+experiments/scientific_confirmation_71000/04_scenario_performance.png,Scientific experiments,scientific evidence,111746,local
+experiments/scientific_confirmation_71000/05_failure_distribution.png,Scientific experiments,scientific evidence,79943,local
+experiments/scientific_confirmation_71000/06_best_vs_final.png,Scientific experiments,scientific evidence,96915,local
+experiments/scientific_confirmation_71000/analyze_confirmation.py,Scientific experiments,scientific evidence,14164,local
+experiments/scientific_confirmation_71000/audit_seeds.py,Scientific experiments,scientific evidence,3814,local
+experiments/scientific_confirmation_71000/buffer_group_statistics.csv,Logs and evaluation datasets,scientific evidence,5627,local
+experiments/scientific_confirmation_71000/checkpoint_manifest.csv,Logs and evaluation datasets,scientific evidence,4360,local
+experiments/scientific_confirmation_71000/development_candidates.md,Documentation,scientific evidence,1025,local
+experiments/scientific_confirmation_71000/episode_results.csv,Logs and evaluation datasets,scientific evidence,717851,local
+experiments/scientific_confirmation_71000/episodes/random.csv,Logs and evaluation datasets,scientific evidence,30705,local
+experiments/scientific_confirmation_71000/episodes/rule_based.csv,Logs and evaluation datasets,scientific evidence,33073,local
+experiments/scientific_confirmation_71000/episodes/seed123_buffer100k_step200000.csv,Logs and evaluation datasets,scientific evidence,43874,local
+experiments/scientific_confirmation_71000/episodes/seed123_buffer100k_step275000.csv,Logs and evaluation datasets,scientific evidence,43895,local
+experiments/scientific_confirmation_71000/episodes/seed123_buffer100k_step300000.csv,Logs and evaluation datasets,scientific evidence,43934,local
+experiments/scientific_confirmation_71000/episodes/seed123_buffer200k_step275000.csv,Logs and evaluation datasets,scientific evidence,43909,local
+experiments/scientific_confirmation_71000/episodes/seed123_buffer200k_step300000.csv,Logs and evaluation datasets,scientific evidence,43791,local
+experiments/scientific_confirmation_71000/episodes/seed42_buffer100k_step175000.csv,Logs and evaluation datasets,scientific evidence,43324,local
+experiments/scientific_confirmation_71000/episodes/seed42_buffer100k_step275000.csv,Logs and evaluation datasets,scientific evidence,43327,local
+experiments/scientific_confirmation_71000/episodes/seed42_buffer100k_step300000.csv,Logs and evaluation datasets,scientific evidence,43419,local
+experiments/scientific_confirmation_71000/episodes/seed42_buffer200k_step275000.csv,Logs and evaluation datasets,scientific evidence,43321,local
+experiments/scientific_confirmation_71000/episodes/seed42_buffer200k_step300000.csv,Logs and evaluation datasets,scientific evidence,43498,local
+experiments/scientific_confirmation_71000/episodes/seed456_buffer100k_step275000.csv,Logs and evaluation datasets,scientific evidence,43966,local
+experiments/scientific_confirmation_71000/episodes/seed456_buffer100k_step300000.csv,Logs and evaluation datasets,scientific evidence,43913,local
+experiments/scientific_confirmation_71000/episodes/seed456_buffer200k_step250000.csv,Logs and evaluation datasets,scientific evidence,43823,local
+experiments/scientific_confirmation_71000/episodes/seed456_buffer200k_step275000.csv,Logs and evaluation datasets,scientific evidence,43657,local
+experiments/scientific_confirmation_71000/episodes/seed456_buffer200k_step300000.csv,Logs and evaluation datasets,scientific evidence,43638,local
+experiments/scientific_confirmation_71000/evaluate_confirmation.py,Training and evaluation scripts,scientific evidence,6122,local
+experiments/scientific_confirmation_71000/evaluation_protocol.json,Scientific experiments,scientific evidence,286,local
+experiments/scientific_confirmation_71000/evaluation_timing.csv,Logs and evaluation datasets,scientific evidence,965,local
+experiments/scientific_confirmation_71000/mission_fingerprints.csv,Logs and evaluation datasets,scientific evidence,44434,local
+experiments/scientific_confirmation_71000/paired_bootstrap.csv,Logs and evaluation datasets,scientific evidence,22243,local
+experiments/scientific_confirmation_71000/paired_training_seed_statistics.csv,Logs and evaluation datasets,scientific evidence,7811,local
+experiments/scientific_confirmation_71000/policy_metrics.csv,Logs and evaluation datasets,scientific evidence,8193,local
+experiments/scientific_confirmation_71000/scientific_figures.pdf,Scientific experiments,scientific evidence,52325,local
+experiments/scientific_confirmation_71000/scientific_report.md,Documentation,scientific evidence,6256,local
+experiments/scientific_confirmation_71000/seed_audit.json,Scientific experiments,scientific evidence,1366,local
+experiments/scientific_confirmation_71000/verification.json,Scientific experiments,scientific evidence,668,local
+experiments/weighted_C_seed42/analyze_weighted.py,Scientific experiments,scientific evidence,8627,local
+experiments/weighted_C_seed42/configuration.json,Scientific experiments,scientific evidence,1548,local
+experiments/weighted_C_seed42/greedy_learning_curves.png,Scientific experiments,scientific evidence,314364,local
+experiments/weighted_C_seed42/matched_checkpoints.csv,Logs and evaluation datasets,scientific evidence,10392,local
+experiments/weighted_C_seed42/paired_differences.csv,Logs and evaluation datasets,scientific evidence,12918,local
+experiments/weighted_C_seed42/plot_telemetry.py,Scientific experiments,scientific evidence,1547,local
+experiments/weighted_C_seed42/README.md,Documentation,scientific evidence,1807,local
+experiments/weighted_C_seed42/results.txt,Scientific experiments,scientific evidence,8416,local
+experiments/weighted_C_seed42/run_weighted_experiment.py,Training and evaluation scripts,scientific evidence,13528,local
+experiments/weighted_C_seed42/scenario_exposure.png,Scientific experiments,scientific evidence,184104,local
+experiments/weighted_C_seed42/training_diagnostics.png,Scientific experiments,scientific evidence,187778,local
+experiments/weighted_C_seed42/verification.json,Scientific experiments,scientific evidence,1206,local
+experiments/weighted_C_seed42/verify_outputs.py,Scientific experiments,scientific evidence,2702,local
+experiments/weighted_C_seed42/weighted16/duration.json,Scientific experiments,scientific evidence,112,local
+experiments/weighted_C_seed42/weighted16/learning_curve.csv,Logs and evaluation datasets,scientific evidence,4788,local
+experiments/weighted_C_seed42/weighted16/step100000_episodes.csv,Logs and evaluation datasets,scientific evidence,31024,local
+experiments/weighted_C_seed42/weighted16/step125000_episodes.csv,Logs and evaluation datasets,scientific evidence,33222,local
+experiments/weighted_C_seed42/weighted16/step150000_episodes.csv,Logs and evaluation datasets,scientific evidence,30903,local
+experiments/weighted_C_seed42/weighted16/step175000_episodes.csv,Logs and evaluation datasets,scientific evidence,32912,local
+experiments/weighted_C_seed42/weighted16/step200000_episodes.csv,Logs and evaluation datasets,scientific evidence,33021,local
+experiments/weighted_C_seed42/weighted16/step225000_episodes.csv,Logs and evaluation datasets,scientific evidence,33132,local
+experiments/weighted_C_seed42/weighted16/step250000_episodes.csv,Logs and evaluation datasets,scientific evidence,33016,local
+experiments/weighted_C_seed42/weighted16/step25000_episodes.csv,Logs and evaluation datasets,scientific evidence,30268,local
+experiments/weighted_C_seed42/weighted16/step275000_episodes.csv,Logs and evaluation datasets,scientific evidence,33283,local
+experiments/weighted_C_seed42/weighted16/step300000_episodes.csv,Logs and evaluation datasets,scientific evidence,33139,local
+experiments/weighted_C_seed42/weighted16/step50000_episodes.csv,Logs and evaluation datasets,scientific evidence,33393,local
+experiments/weighted_C_seed42/weighted16/step75000_episodes.csv,Logs and evaluation datasets,scientific evidence,32460,local
+experiments/weighted_C_seed42/weighted16/telemetry.csv,Logs and evaluation datasets,scientific evidence,2959,local
+experiments/weighted_C_seed42/weighted16/training_episodes.csv,Logs and evaluation datasets,scientific evidence,121409,local
+experiments/worker_relative_seed42/analyze_experiment.py,Scientific experiments,scientific evidence,7440,local
+experiments/worker_relative_seed42/configuration.json,Scientific experiments,scientific evidence,1668,local
+experiments/worker_relative_seed42/control16/duration.json,Scientific experiments,scientific evidence,112,local
+experiments/worker_relative_seed42/control16/learning_curve.csv,Logs and evaluation datasets,scientific evidence,5078,local
+experiments/worker_relative_seed42/control16/step100000_episodes.csv,Logs and evaluation datasets,scientific evidence,32314,local
+experiments/worker_relative_seed42/control16/step125000_episodes.csv,Logs and evaluation datasets,scientific evidence,32461,local
+experiments/worker_relative_seed42/control16/step150000_episodes.csv,Logs and evaluation datasets,scientific evidence,33662,local
+experiments/worker_relative_seed42/control16/step175000_episodes.csv,Logs and evaluation datasets,scientific evidence,31412,local
+experiments/worker_relative_seed42/control16/step200000_episodes.csv,Logs and evaluation datasets,scientific evidence,33042,local
+experiments/worker_relative_seed42/control16/step225000_episodes.csv,Logs and evaluation datasets,scientific evidence,32787,local
+experiments/worker_relative_seed42/control16/step250000_episodes.csv,Logs and evaluation datasets,scientific evidence,32340,local
+experiments/worker_relative_seed42/control16/step25000_episodes.csv,Logs and evaluation datasets,scientific evidence,30305,local
+experiments/worker_relative_seed42/control16/step275000_episodes.csv,Logs and evaluation datasets,scientific evidence,31932,local
+experiments/worker_relative_seed42/control16/step300000_episodes.csv,Logs and evaluation datasets,scientific evidence,32230,local
+experiments/worker_relative_seed42/control16/step50000_episodes.csv,Logs and evaluation datasets,scientific evidence,31526,local
+experiments/worker_relative_seed42/control16/step75000_episodes.csv,Logs and evaluation datasets,scientific evidence,32148,local
+experiments/worker_relative_seed42/control16/training_episodes.csv,Logs and evaluation datasets,scientific evidence,127246,local
+experiments/worker_relative_seed42/greedy_learning_curves.png,Scientific experiments,scientific evidence,301221,local
+experiments/worker_relative_seed42/matched_checkpoints.csv,Logs and evaluation datasets,scientific evidence,10664,local
+experiments/worker_relative_seed42/paired_differences.csv,Logs and evaluation datasets,scientific evidence,12700,local
+experiments/worker_relative_seed42/references/frozen_dqn_episodes.csv,Logs and evaluation datasets,scientific evidence,31932,local
+experiments/worker_relative_seed42/references/frozen_dqn_summary.json,Scientific experiments,scientific evidence,750,local
+experiments/worker_relative_seed42/references/rule_based_episodes.csv,Logs and evaluation datasets,scientific evidence,33267,local
+experiments/worker_relative_seed42/references/rule_based_summary.json,Scientific experiments,scientific evidence,696,local
+experiments/worker_relative_seed42/run_experiment.py,Training and evaluation scripts,scientific evidence,9863,local
+experiments/worker_relative_seed42/run_treatment.py,Training and evaluation scripts,scientific evidence,842,local
+experiments/worker_relative_seed42/training_diagnostics.png,Scientific experiments,scientific evidence,172490,local
+experiments/worker_relative_seed42/treatment20/duration.json,Scientific experiments,scientific evidence,112,local
+experiments/worker_relative_seed42/treatment20/learning_curve.csv,Logs and evaluation datasets,scientific evidence,5030,local
+experiments/worker_relative_seed42/treatment20/step100000_episodes.csv,Logs and evaluation datasets,scientific evidence,33835,local
+experiments/worker_relative_seed42/treatment20/step125000_episodes.csv,Logs and evaluation datasets,scientific evidence,32494,local
+experiments/worker_relative_seed42/treatment20/step150000_episodes.csv,Logs and evaluation datasets,scientific evidence,32941,local
+experiments/worker_relative_seed42/treatment20/step175000_episodes.csv,Logs and evaluation datasets,scientific evidence,33265,local
+experiments/worker_relative_seed42/treatment20/step200000_episodes.csv,Logs and evaluation datasets,scientific evidence,33012,local
+experiments/worker_relative_seed42/treatment20/step225000_episodes.csv,Logs and evaluation datasets,scientific evidence,32538,local
+experiments/worker_relative_seed42/treatment20/step250000_episodes.csv,Logs and evaluation datasets,scientific evidence,32461,local
+experiments/worker_relative_seed42/treatment20/step25000_episodes.csv,Logs and evaluation datasets,scientific evidence,32328,local
+experiments/worker_relative_seed42/treatment20/step275000_episodes.csv,Logs and evaluation datasets,scientific evidence,32372,local
+experiments/worker_relative_seed42/treatment20/step300000.zip,Experimental checkpoints,scientific evidence,344373,local
+experiments/worker_relative_seed42/treatment20/step300000_episodes.csv,Logs and evaluation datasets,scientific evidence,31922,local
+experiments/worker_relative_seed42/treatment20/step50000_episodes.csv,Logs and evaluation datasets,scientific evidence,31426,local
+experiments/worker_relative_seed42/treatment20/step75000_episodes.csv,Logs and evaluation datasets,scientific evidence,32264,local
+experiments/worker_relative_seed42/treatment20/training_episodes.csv,Logs and evaluation datasets,scientific evidence,130532,local
+forklift_env.py,Core implementation,essential,9190,local
+logs/dqn_300k_episodes.csv,Logs and evaluation datasets,scientific evidence,110228,local
+logs/dqn_300k_explore06_episodes.csv,Logs and evaluation datasets,scientific evidence,86725,local
+logs/dqn_300k_explore06_progress.csv,Logs and evaluation datasets,scientific evidence,1436,local
+logs/dqn_300k_explore06_validation.csv,Logs and evaluation datasets,scientific evidence,1645,local
+logs/dqn_300k_progress.csv,Logs and evaluation datasets,scientific evidence,1412,local
+logs/dqn_300k_seed123_episodes.csv,Logs and evaluation datasets,scientific evidence,108860,local
+logs/dqn_300k_seed123_explore06_episodes.csv,Logs and evaluation datasets,scientific evidence,87098,local
+logs/dqn_300k_seed123_explore06_progress.csv,Logs and evaluation datasets,scientific evidence,1448,local
+logs/dqn_300k_seed123_explore06_validation.csv,Logs and evaluation datasets,scientific evidence,1574,local
+logs/dqn_300k_seed123_progress.csv,Logs and evaluation datasets,scientific evidence,1468,local
+logs/dqn_300k_seed123_target5000_episodes.csv,Logs and evaluation datasets,scientific evidence,53648,local
+logs/dqn_300k_seed123_target5000_progress.csv,Logs and evaluation datasets,scientific evidence,1476,local
+logs/dqn_300k_seed123_target5000_validation.csv,Logs and evaluation datasets,scientific evidence,1690,local
+logs/dqn_300k_seed123_validation.csv,Logs and evaluation datasets,scientific evidence,1651,local
+logs/dqn_300k_target5000_episodes.csv,Logs and evaluation datasets,scientific evidence,55276,local
+logs/dqn_300k_target5000_progress.csv,Logs and evaluation datasets,scientific evidence,1475,local
+logs/dqn_300k_target5000_validation.csv,Logs and evaluation datasets,scientific evidence,1689,local
+logs/dqn_300k_validation.csv,Logs and evaluation datasets,scientific evidence,1696,local
+logs/dqn_buffer200k_300k_episodes.csv,Logs and evaluation datasets,scientific evidence,107176,local
+logs/dqn_buffer200k_300k_progress.csv,Logs and evaluation datasets,scientific evidence,1462,local
+logs/dqn_buffer200k_300k_seed123_episodes.csv,Logs and evaluation datasets,scientific evidence,101589,local
+logs/dqn_buffer200k_300k_seed123_progress.csv,Logs and evaluation datasets,scientific evidence,1346,local
+logs/dqn_buffer200k_300k_seed123_validation.csv,Logs and evaluation datasets,scientific evidence,1576,local
+logs/dqn_buffer200k_300k_validation.csv,Logs and evaluation datasets,scientific evidence,1810,local
+logs/dqn_curriculum_buffer200k_300k_episodes.csv,Logs and evaluation datasets,scientific evidence,136818,local
+logs/dqn_curriculum_buffer200k_300k_progress.csv,Logs and evaluation datasets,scientific evidence,1467,local
+logs/dqn_curriculum_buffer200k_300k_seed123_episodes.csv,Logs and evaluation datasets,scientific evidence,130038,local
+logs/dqn_curriculum_buffer200k_300k_seed123_progress.csv,Logs and evaluation datasets,scientific evidence,1301,local
+logs/dqn_curriculum_buffer200k_300k_seed123_validation.csv,Logs and evaluation datasets,scientific evidence,1620,local
+logs/dqn_curriculum_buffer200k_300k_validation.csv,Logs and evaluation datasets,scientific evidence,1719,local
+logs/dqn_lr3e5_seed123_episodes.csv,Logs and evaluation datasets,scientific evidence,79857,local
+logs/dqn_lr3e5_seed123_progress.csv,Logs and evaluation datasets,scientific evidence,1345,local
+logs/dqn_lr3e5_seed123_validation.csv,Logs and evaluation datasets,scientific evidence,1659,local
+logs/dqn_lr3e5_seed42_episodes.csv,Logs and evaluation datasets,scientific evidence,95858,local
+logs/dqn_lr3e5_seed42_progress.csv,Logs and evaluation datasets,scientific evidence,1351,local
+logs/dqn_lr3e5_seed42_validation.csv,Logs and evaluation datasets,scientific evidence,1595,local
+logs/dqn_net256_buffer200k_300k_episodes.csv,Logs and evaluation datasets,scientific evidence,108821,local
+logs/dqn_net256_buffer200k_300k_progress.csv,Logs and evaluation datasets,scientific evidence,1395,local
+logs/dqn_net256_buffer200k_300k_seed123_episodes.csv,Logs and evaluation datasets,scientific evidence,101754,local
+logs/dqn_net256_buffer200k_300k_seed123_progress.csv,Logs and evaluation datasets,scientific evidence,1392,local
+logs/dqn_net256_buffer200k_300k_seed123_validation.csv,Logs and evaluation datasets,scientific evidence,1659,local
+logs/dqn_net256_buffer200k_300k_validation.csv,Logs and evaluation datasets,scientific evidence,1776,local
+logs/dqn_pilot_diagnostics.csv,Logs and evaluation datasets,scientific evidence,19259,local
+logs/dqn_pilot_episodes.csv,Logs and evaluation datasets,scientific evidence,20800,local
+logs/dqn_pilot_progress.csv,Logs and evaluation datasets,scientific evidence,1365,local
+logs/final_evaluation_bootstrap.csv,Logs and evaluation datasets,scientific evidence,856,local
+logs/final_evaluation_episodes.csv,Logs and evaluation datasets,scientific evidence,108117,local
+logs/final_evaluation_per_scenario.csv,Logs and evaluation datasets,scientific evidence,1249,local
+logs/final_evaluation_report.md,Logs and evaluation datasets,scientific evidence,3847,local
+logs/final_evaluation_summary.csv,Logs and evaluation datasets,scientific evidence,631,local
+models/dqn_300k_best.zip,Experimental checkpoints,scientific evidence,335981,local
+models/dqn_300k_final.zip,Experimental checkpoints,scientific evidence,335965,local
+models/dqn_300k_seed123_best.zip,Experimental checkpoints,scientific evidence,335982,local
+models/dqn_300k_seed123_final.zip,Experimental checkpoints,scientific evidence,335962,local
+models/dqn_300k_seed123_step275000.zip,Experimental checkpoints,scientific evidence,335978,local
+models/dqn_300k_step275000.zip,Experimental checkpoints,scientific evidence,335981,local
+models/dqn_buffer200k_300k_best.zip,Official trained model,essential,335985,local
+models/dqn_buffer200k_300k_final.zip,Experimental checkpoints,scientific evidence,335965,local
+models/dqn_buffer200k_300k_seed123_final.zip,Experimental checkpoints,scientific evidence,335966,local
+models/dqn_buffer200k_300k_seed123_step275000.zip,Experimental checkpoints,scientific evidence,335978,local
+models/dqn_buffer200k_300k_step250000.zip,Deep RL diagnostic checkpoint,scientific evidence,335981,local
+README.md,Documentation,essential,7877,local
+requirements-lock.txt,Configuration,essential,633,local
+requirements.txt,Configuration,essential,179,local
+test_env.py,Tests,essential,13395,local
+test_worker_relative_env.py,Tests,essential,5631,local
+tools/reproduce_figures.py,Training and evaluation scripts,essential,2367,local
+train_dqn.py,Training and evaluation scripts,essential,14030,local
+visualize_warehouse.py,Simulator and demonstration,essential,10701,local
+warehouse_scene.py,Simulator and demonstration,essential,9597,local
+warehouse_session.py,Simulator and demonstration,essential,3321,local
+worker_relative_env.py,Core implementation,essential,1530,local

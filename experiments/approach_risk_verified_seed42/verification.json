@@ -1,0 +1,30 @@
+{
+  "frozen_sha256": "77e56741190026941391084df3b68fe348625418372c8e76dc8e5f8368441ef2",
+  "total_evaluations": 7200,
+  "developments_seeds": [
+    60000,
+    60599
+  ],
+  "scenario_counts": {
+    "A": 201,
+    "C": 194,
+    "B": 205
+  },
+  "tests_passed": 25,
+  "training_rewards": {
+    "original_reward": 200210.3777204543,
+    "shaping_reward": 4.091478563017809,
+    "shaped_reward": 200214.46919901736
+  },
+  "C_training_behavior": {
+    "near_waits": 62,
+    "near_reverses": 79,
+    "crossings": 606,
+    "approached": 1045
+  },
+  "duration": {
+    "wall_seconds": 4388.7971609000015,
+    "eval_save_seconds": 543.7928303000081,
+    "num_timesteps": 300000
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "A": {
+      "episode_starts": 813,
+      "episodes_completed": 812,
+      "transitions": 88422,
+      "replay_resident": 60495,
+      "minibatch_draws": 1272538,
+      "last_interval_minibatch_draws": 118236
+    },
+    "B": {
+      "episode_starts": 783,
+      "episodes_completed": 783,
+      "transitions": 61860,
+      "replay_resident": 39190,
+      "minibatch_draws": 1043304,
+      "last_interval_minibatch_draws": 83929
+    },
+    "C": {
+      "episode_starts": 1610,
+      "episodes_completed": 1610,
+      "transitions": 149718,
+      "replay_resident": 100315,
+      "minibatch_draws": 2404158,
+      "last_interval_minibatch_draws": 197835
+    }
+  },
+  "events": {
+    "C_worker_collisions": 616,
+    "C_near_worker_wait_actions": 109,
+    "C_approach_episodes": 1353,
+    "C_crossings": 741,
+    "C_approach_wait_cross_sequences": 15
+  },
+  "frozen_sha256": "77e56741190026941391084df3b68fe348625418372c8e76dc8e5f8368441ef2",
+  "duration": {
+    "wall_seconds": 4518.693545099995,
+    "eval_save_seconds": 603.0088810000088,
+    "num_timesteps": 300000
+  },
+  "episode_evaluations": 7200,
+  "seeds": [
+    60000,
+    60599
+  ]
+}

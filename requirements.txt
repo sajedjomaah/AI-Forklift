@@ -1,4 +1,9 @@
+﻿# Direct runtime and analysis dependencies. Use requirements-lock.txt for the audited stack.
 numpy
 gymnasium
 stable-baselines3
+torch
 panda3d>=1.10.15,<1.11
+matplotlib
+Pillow
+

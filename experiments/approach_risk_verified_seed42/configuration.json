@@ -1,0 +1,53 @@
+{
+  "learning_rate": 0.0001,
+  "buffer_size": 200000,
+  "learning_starts": 5000,
+  "batch_size": 64,
+  "tau": 1.0,
+  "gamma": 0.99,
+  "train_freq": 4,
+  "gradient_steps": 1,
+  "target_update_interval": 1000,
+  "exploration_fraction": 0.3,
+  "exploration_initial_eps": 1.0,
+  "exploration_final_eps": 0.05,
+  "optimize_memory_usage": false,
+  "n_steps": 1,
+  "max_grad_norm": 10,
+  "stats_window_size": 100,
+  "replay_buffer_class": null,
+  "replay_buffer_kwargs": null,
+  "policy_kwargs": {
+    "net_arch": [
+      128,
+      128
+    ]
+  },
+  "verbose": 1,
+  "seed": 42,
+  "device": "cpu",
+  "tensorboard_log": null,
+  "width": 16,
+  "timesteps": 300000,
+  "policy": "MlpPolicy",
+  "scenario_probabilities": {
+    "A": 0.3333333333333333,
+    "B": 0.3333333333333333,
+    "C": 0.3333333333333333
+  },
+  "torch_threads": 1,
+  "sb3": "2.9.2",
+  "eval_interval": 25000,
+  "eval_seeds": [
+    60000,
+    60599
+  ],
+  "frozen_sha256": "77e56741190026941391084df3b68fe348625418372c8e76dc8e5f8368441ef2",
+  "tests_passed": 25,
+  "horizon": 0.5,
+  "contact_radius": 0.55,
+  "risk_threshold": 1.15,
+  "coefficient": 0.1,
+  "forecast": "Point-to-segment clearance with exact patrol reflection",
+  "behavior": "While carrying in C before counted crossing, wait/reverse within 1 unit of worker and at or south of patrol. Approach within the expanded patrol x bounds and 0.55 to 1 units south. First collision-free completion inside those x bounds and at least 0.55 north."
+}

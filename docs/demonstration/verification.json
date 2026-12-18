@@ -1,0 +1,205 @@
+{
+  "duration_seconds": 180,
+  "frame_count": 5400,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "video_codec": "H.264",
+  "audio_codec": "AAC",
+  "video_bytes": 7394536,
+  "video_sha256": "839f441173a721a2c58157785da632a96f8d5428c6c53f7080b72e89d7710775",
+  "narration": "Windows SAPI Microsoft Zira Desktop, English (US)",
+  "narration_words": 256,
+  "subtitle_cues": 23,
+  "voice_activity_verified_against_subtitles": true,
+  "fully_decoded_without_errors": true,
+  "storyboard": [
+    [
+      0,
+      10,
+      "Introduction"
+    ],
+    [
+      10,
+      25,
+      "Environment and mission"
+    ],
+    [
+      25,
+      60,
+      "Scenario A"
+    ],
+    [
+      60,
+      105,
+      "Scenario B"
+    ],
+    [
+      105,
+      135,
+      "Scenario C delivery"
+    ],
+    [
+      135,
+      165,
+      "Scenario C worker collision"
+    ],
+    [
+      165,
+      180,
+      "Independent confirmation"
+    ]
+  ],
+  "active_replay_seconds_approx": 149,
+  "archived_confirmation": {
+    "random": {
+      "deliveries": 0,
+      "scenario_totals": {
+        "A": 197,
+        "C": 199,
+        "B": 204
+      },
+      "scenario_deliveries": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      }
+    },
+    "rule_based": {
+      "deliveries": 348,
+      "scenario_totals": {
+        "A": 197,
+        "C": 199,
+        "B": 204
+      },
+      "scenario_deliveries": {
+        "A": 197,
+        "B": 0,
+        "C": 151
+      }
+    },
+    "seed42_buffer200k_step275000": {
+      "deliveries": 499,
+      "scenario_totals": {
+        "A": 197,
+        "C": 199,
+        "B": 204
+      },
+      "scenario_deliveries": {
+        "A": 197,
+        "B": 188,
+        "C": 114
+      }
+    }
+  },
+  "illustrative_missions": [
+    {
+      "seed": 60001,
+      "controller": "DQN",
+      "outcome": "Collision",
+      "collision": "worker",
+      "steps": 53,
+      "total_original_reward": -28.42026291103429,
+      "archived_replay_exact": true
+    },
+    {
+      "seed": 60009,
+      "controller": "DQN",
+      "outcome": "Delivered",
+      "collision": null,
+      "steps": 67,
+      "total_original_reward": 121.98759206658532,
+      "archived_replay_exact": true
+    },
+    {
+      "seed": 71001,
+      "controller": "Random",
+      "outcome": "Collision",
+      "collision": "wall",
+      "steps": 100,
+      "total_original_reward": -50.95300035173421,
+      "archived_replay_exact": true
+    },
+    {
+      "seed": 71001,
+      "controller": "Rule-based",
+      "outcome": "Delivered",
+      "collision": null,
+      "steps": 126,
+      "total_original_reward": 121.37347762609593,
+      "archived_replay_exact": true
+    },
+    {
+      "seed": 71001,
+      "controller": "DQN",
+      "outcome": "Delivered",
+      "collision": null,
+      "steps": 67,
+      "total_original_reward": 121.97462076679406,
+      "archived_replay_exact": true
+    },
+    {
+      "seed": 71005,
+      "controller": "Random",
+      "outcome": "Collision",
+      "collision": "wall",
+      "steps": 94,
+      "total_original_reward": -51.201657061056004,
+      "archived_replay_exact": true
+    },
+    {
+      "seed": 71005,
+      "controller": "Rule-based",
+      "outcome": "Collision",
+      "collision": "shelf",
+      "steps": 28,
+      "total_original_reward": -29.523626174717606,
+      "archived_replay_exact": true
+    },
+    {
+      "seed": 71005,
+      "controller": "DQN",
+      "outcome": "Delivered",
+      "collision": null,
+      "steps": 85,
+      "total_original_reward": 121.52160002419467,
+      "archived_replay_exact": true
+    }
+  ],
+  "worker_collision_decision": {
+    "seed": 60001,
+    "step": 53,
+    "action": "Forward",
+    "q": 32.69,
+    "terminal_reward": -50.01,
+    "td_error": -82.7
+  },
+  "frozen_checkpoint_sha256": "77e56741190026941391084df3b68fe348625418372c8e76dc8e5f8368441ef2",
+  "unchanged_official_documents_sha256": {
+    "Oral_Speech.docx": "4e2ad88b66f7162ab17c430e2690cadeaac78946f0c6e201cc3bbd4d975bd560",
+    "Oral_Speech.pdf": "f1dbb04ce32fe5254abadc435f10227b826791580a46a1f0d77d9c2755ca1963",
+    "Presentation.pdf": "99a46202c9768c731150c9a3032f4a4937bd5f14a97a6f23b26248a44ad1b9cb",
+    "Presentation.pptx": "df43a527fbaf4ab1d069f0deecff3fd34bcb44803b9b6bebd4a907969c98b628",
+    "Scientific_Report.docx": "e313a94dbe2b3dddbf2fedcaf22122342d4373d8e51b2a78939aeda7a984adb1",
+    "Scientific_Report.pdf": "05a0c0d0ec68380c35abef3787d83f87abdb0a2d97d56fcf2275cb303450b276"
+  },
+  "visual_review": {
+    "sampling_interval_seconds": 2,
+    "sampled_frames": 90,
+    "full_size_checks_seconds": [
+      13,
+      30,
+      77,
+      103,
+      128,
+      153,
+      161,
+      173
+    ],
+    "narration_pdf_pages_reviewed": 2,
+    "notes": "All seven sections inspected. Final outcomes, labels, text placement and chart figures are readable."
+  },
+  "elapsed_seconds_approx": 3321
+}

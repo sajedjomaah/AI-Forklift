@@ -1,0 +1,13 @@
+seed,checkpoint,scenario,outcome,collision_kind,steps,wait_actions,pre_action_within_1,waits_within_1,forwards_within_1,last_5_actions,terminal_position_stall_steps,trailing_alternating_turns,terminal_pre_action_worker_distance
+60000,275000,A,delivered,,66,0,0,0,0,Forward / Forward / Forward / Forward / Turn left,1,1,3.5772786948553326
+60000,300000,A,timeout,,500,0,0,0,0,Turn right / Turn left / Turn right / Turn left / Turn right,438,438,3.103270071123291
+60004,275000,B,delivered,,78,0,0,0,0,Forward / Forward / Forward / Forward / Turn left,1,1,1.8246479104549531
+60004,300000,B,delivered,,99,0,0,0,0,Turn right / Turn left / Turn right / Turn left / Forward,0,0,4.084517767629846
+60009,275000,C,delivered,,67,0,0,0,0,Forward / Forward / Forward / Forward / Turn left,1,1,1.7753521347057108
+60009,300000,C,timeout,,500,0,3,0,2,Turn left / Turn right / Turn left / Turn right / Turn left,433,433,1.2294507047584065
+60001,275000,C,collision,worker,53,0,2,0,2,Forward / Forward / Forward / Forward / Forward,0,0,0.6168563805252997
+60001,300000,C,collision,worker,53,0,2,0,2,Forward / Forward / Forward / Forward / Forward,0,0,0.6532435593209089
+60068,275000,B,collision,shelf,30,0,0,0,0,Forward / Forward / Forward / Forward / Forward,1,0,6.295837340562952
+60068,300000,B,delivered,,111,0,0,0,0,Turn right / Turn left / Turn right / Turn left / Forward,0,0,4.116016585842401
+60088,275000,B,timeout,,500,0,0,0,0,Turn left / Turn right / Turn left / Turn right / Turn left,479,479,5.941638187775458
+60088,300000,B,collision,shelf,68,0,0,0,0,Forward / Forward / Forward / Forward / Forward,0,0,5.9567328821637355

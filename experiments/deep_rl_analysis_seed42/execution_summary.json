@@ -1,0 +1,52 @@
+{
+  "analysis_and_figure_seconds": 79.68626329999825,
+  "replay": {
+    "seconds": 47.933436299994355,
+    "checkpoint_sha256": {
+      "250000": "98d27a9f888f68469e3b2af3e720fb16f71c42a83f70974f2025a1076c5f1cd9",
+      "275000": "77e56741190026941391084df3b68fe348625418372c8e76dc8e5f8368441ef2",
+      "300000": "88bfbb82de41cc683dfbe0af3b56705b504d82f48596aed52a7fe68eafffd383"
+    },
+    "audited_seeds": [
+      60000,
+      60004,
+      60009,
+      60001,
+      60068,
+      60088
+    ],
+    "recorded_transitions": 2125,
+    "recorded_decisions": 28,
+    "saved_reference_episodes_matched": 12,
+    "online_argmax_verified": true,
+    "reward_reconstruction_exact_within_tolerance": true,
+    "training": false,
+    "changed_checkpoints": false,
+    "observation_fields": [
+      "x_norm",
+      "y_norm",
+      "sin_heading",
+      "cos_heading",
+      "target_distance_norm",
+      "sin_bearing",
+      "cos_bearing",
+      "ray_front",
+      "ray_left",
+      "ray_right",
+      "ray_back",
+      "worker_dx_norm",
+      "worker_dy_norm",
+      "worker_vx_norm",
+      "worker_vy_norm",
+      "carrying"
+    ],
+    "action_names": [
+      "Forward",
+      "Turn left",
+      "Turn right",
+      "Wait",
+      "Reverse"
+    ]
+  },
+  "figure_count": 6
+}
